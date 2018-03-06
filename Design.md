@@ -2,7 +2,7 @@
 
 ## Introduction
 ## Scope
-	[] It is a core library without a specific backend model
+	[x] It is a core library without a specific backend model
 ## Related Work/Linkages
 ## Requirements
 	- python 3
